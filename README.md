@@ -22,6 +22,7 @@ Device 1 runs every day and aims to finish by 9:30 am India time: it adds yester
 | Doc | Covers |
 |---|---|
 | [Ads and sales drop](docs/ads-and-sales-drop-2026-12-23.md) | All 62 ad campaigns, and why orders fell from 20 Dec |
+| [Latest daily ads update](docs/meta-ads-daily-2026-12-23.md) ([by day](docs/data/meta-ads-by-campaign-by-day.csv)) | Meta spend and purchases, 23 Dec: what changed, and live ads with low stock |
 | [Meta ads audit](docs/meta-ads-audit-2026-12-23.md) ([CSV](docs/data/meta-ads-by-campaign-2026-12-23.csv)) | Spend, purchases and tracking for all 16 December campaigns, from Meta |
 | [Stock](docs/stock-2026-12-23.pdf) ([CSV](docs/data/stock-2026-12-23.csv)) | Every product and size, 23 Dec |
 | [Meta ads before and after](docs/meta-ads-before-after-2026-12-11.pdf) | The store before and after ads started |

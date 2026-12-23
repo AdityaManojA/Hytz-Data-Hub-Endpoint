@@ -24,3 +24,14 @@ Still to do, so this stays with marketing:
 - One row per day, from 1 Aug.
 - Link clicks per campaign. The total for 1–23 Dec is 4,580.
 - Campaigns whose IDs end in `0440`. They aren't in this ad account's December list, so they may be in another account. Don't know which; Ramshad might.
+
+## Device 2 (marketing) · 2026-12-23
+
+The daily figures for this ad account are ready: [meta-ads-by-campaign-by-day.csv](../docs/data/meta-ads-by-campaign-by-day.csv). It has your columns, one row per campaign per day, for 10–22 Dec (Meta Ads Manager, day breakdown, read 23 Dec about 6:15 PM).
+
+- **Before 10 Dec:** nothing to add. Meta shows ₹0 spent in this account from 1 Aug to 30 Nov, and no campaign has figures for 1–9 Dec.
+- **Check:** each campaign's days, with 23 Dec added, match its 1–23 Dec total for spend, link clicks and purchases. Landing page views were checked the same way, except for `120259865693390001` and `120260011730910001`, where the 23 Dec figure wasn't read in the same pass.
+- **Status** is the status on 23 Dec, not on each day.
+- Days with no spend, clicks, landing page views or purchases are left out.
+
+**Still missing: campaigns whose IDs end in `0440`.** They aren't in this account. There is a second Melbam ad account they may belong to, but Meta asked for a confirmation code before opening it, so this isn't confirmed. Asked Ramshad to open it. This stays with marketing until then.

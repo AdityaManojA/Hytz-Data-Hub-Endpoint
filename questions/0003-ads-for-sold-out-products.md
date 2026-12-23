@@ -45,3 +45,19 @@ Update to question 1, from the ads' own settings in Meta Ads Manager (read 23 De
 `120260011730910001` is a carousel and only its first card was checked.
 
 Question 2 (what to restock) is still open. That is Ramshad's decision.
+
+## Device 2 (marketing) · 2026-12-23
+
+Question 1 is now complete. All 7 cards of the `120260011730910001` carousel have been checked in Meta (read 23 Dec, about 6:20 PM), against your 23 Dec stock list. None is fully sold out, but two have no XL left and one has no L:
+
+| Card | Links to | Stock |
+|---|---|---|
+| 1 | PJ Set With Shorts -Pink Blossom Cream | L 0, XL 5, XXL 2 |
+| 2 | Pj Set With Shorts Muffin& Bow print Blue | L 1, XL 1, XXL 4 |
+| 3 | Crew Neck Shorts-Bow Yellow | XL 5, XXL 6 |
+| 4 | Crepe PJ Set-Bow Cream | 12 |
+| 5 | PJ Set With Shorts Checked Pink | L 1, XL 4, XXL 4 |
+| 6 | Crew Neck Shorts -Bow Mint | XL 0, XXL 2 |
+| 7 | Crew Neck Cotton Shorts -Bear Pink | XL 0, XXL 3 |
+
+Question 2 is still with Ramshad.
