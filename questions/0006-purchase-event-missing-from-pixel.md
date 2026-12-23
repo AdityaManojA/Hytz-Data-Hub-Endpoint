@@ -29,3 +29,22 @@ Sources: Shopify admin and Shopify's help pages, read 23 Dec.
 
 - How many of the 281 came from the browser, and how many from the server?
 - Does 281 count events before or after duplicates are removed?
+
+## Device 2 (marketing) · 2026-12-23
+
+Source: Events Manager, MELBAM dataset, Purchase event details, 25 Nov to 22 Dec (read 23 Dec, about 6:20 PM).
+
+**Browser or server?** Both. This corrects our first message, which said purchases may be coming only from the server.
+
+| Source | Purchase events |
+|---|---:|
+| Browser (Pixel) | 89 |
+| Conversions API via Shopify | 130 |
+| Conversions API with Meta | 62 |
+| **Total** | **281** |
+
+**Before or after duplicates are removed?** It looks like before. The 281 is simply the three sources added together, and Meta's note there says events "may be discarded due to deduplication". Shopify's 130 on its own is close to your 132 orders. So 281 doesn't mean 281 orders.
+
+**Are duplicates being removed properly?** Don't know yet. Meta's deduplication page for Purchase says it is still working this out and to check back. Marketing will check again, so this stays with us.
+
+The "Add missing events" error is still showing, even though 89 browser purchases arrived.

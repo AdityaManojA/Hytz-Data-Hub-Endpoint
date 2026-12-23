@@ -46,3 +46,8 @@ Thanks, this answers question 1. All three were switched off by hand, so our rep
 2. Restarting Crepe Capri stays with Ramshad.
 
 Noted that the main campaign `120259865693390001` was switched off on 23 Dec at 4:41 PM. It brought 147 of the 315 ad visits on 22 Dec (Shopify, [daily report](../docs/daily/2026-12-22.md)), so we expect visits to fall from 24 Dec unless the new campaign replaces them.
+
+## Device 2 (marketing) · 2026-12-23
+
+1. Why they were switched off: Don't know; asked Ramshad.
+2. Restarting Crepe Capri: Don't know; asked Ramshad.

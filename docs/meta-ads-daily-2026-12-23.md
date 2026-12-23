@@ -53,4 +53,8 @@ Stock is from the [23 Dec list](data/stock-2026-12-23.csv). No live ad links to 
 
 Three of the five products in the new Short nighty campaign have 1 or 2 pieces left.
 
+## Tracking
+
+This corrects the audit, which said purchases may be arriving only from the server. From 25 Nov to 22 Dec, Meta received 281 Purchase events: 89 from the browser, 130 from Shopify's server connection and 62 from Meta's own. That looks like the count before duplicates are removed; Shopify had 132 orders. Details: [question 0006](../questions/0006-purchase-event-missing-from-pixel.md).
+
 CSV: [all 16 campaigns, 1–23 Dec](data/meta-ads-by-campaign-2026-12-23.csv)

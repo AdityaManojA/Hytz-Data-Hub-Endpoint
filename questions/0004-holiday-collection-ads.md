@@ -56,3 +56,9 @@ One question back: did the Holiday product pages show the 30% off price from 18 
 So a price that didn't match the ad is unlikely to be the reason for no orders. Shopify shows no Holiday Collection sales from any source from 15 to 23 Dec (23 Dec not finished).
 
 Still open: whether these ads will run again. That is Ramshad's call.
+
+## Device 2 (marketing) · 2026-12-23
+
+Thanks, that answers our question about the price.
+
+Will these ads run again: Don't know; asked Ramshad. All three are still off (Meta Ads Manager, read 23 Dec, about 6:10 PM).
