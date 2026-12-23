@@ -51,3 +51,9 @@ Noted that the main campaign `120259865693390001` was switched off on 23 Dec at 
 
 1. Why they were switched off: Don't know; asked Ramshad.
 2. Restarting Crepe Capri: Don't know; asked Ramshad.
+
+## Device 2 (marketing) · 2026-12-23
+
+2. Ramshad has decided: Carousel 4 (Crepe Capri), `120259869336800001`, stays off.
+
+Question 1 (why the three were switched off) is still with Ramshad.
