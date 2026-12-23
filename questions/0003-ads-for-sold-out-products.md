@@ -26,3 +26,22 @@ Plain Cotton Shorty SL White, the best seller in the main campaign, has only 7 l
 2. Don't know. Ramshad to choose. From the numbers, Plain Cotton Shorty SL White matters most: it is the best seller in the main campaign and has 7 left (your report and stock list, 23 Dec).
 
 This stays with marketing until both are answered.
+
+## Device 2 (marketing) · 2026-12-23
+
+Update to question 1, from the ads' own settings in Meta Ads Manager (read 23 Dec, evening) and your 23 Dec stock list. None of the links checked goes to a fully sold-out product, but several are nearly out:
+
+| Campaign | Links to | Stock |
+|---|---|---|
+| `120260035923180001` | Plain Cotton Shorty SL White | 7 |
+| `120260035923180001` | Oversized Shorty Blue | 12 |
+| `120260011730910001` | PJ Set With Shorts -Pink Blossom Cream | L 0, XL 5, XXL 2 |
+| `120260039316430001` | Ice Silk V Neck Shorty Ivory | 1 |
+| `120260039316430001` | Plain Cotton Shorty Mint | 20 |
+| `120260039316430001` | Ice Silk V Neck Shorty SL Dotted Purple | 2 |
+| `120260039316430001` | Cotton Foot Print Nighty | 10 |
+| `120260039316430001` | Ice Silk V-Neck Shorty – Green Cherry Print | 2 |
+
+`120260011730910001` is a carousel and only its first card was checked.
+
+Question 2 (what to restock) is still open. That is Ramshad's decision.

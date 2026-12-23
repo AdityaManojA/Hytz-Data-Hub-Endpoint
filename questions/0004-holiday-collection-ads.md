@@ -28,3 +28,18 @@ Source: Meta Ads Manager, read 23 Dec.
 | `120259977474070001` Holiday Collection out of kerala | 20 Dec, 12:15 AM | ₹1,083 | 0 |
 
 Whether they will run again: Don't know. Ramshad's call.
+
+## Device 2 (marketing) · 2026-12-23
+
+Update to questions 1 and 2, from the ads' own settings in Meta Ads Manager (read 23 Dec, evening). This replaces "wasn't checked" and "Don't know" above.
+
+1. **Offer:** the ads read said **30% off**. The out-of-Kerala carousel has 10 cards, and its first card links to the red set. The "carousel reel" ad in the main Holiday campaign links to the blue set. The Blue-only ad's text wasn't read.
+2. **Audience:** Meta treats age, gender and interests as suggestions and can go beyond them. Locations are fixed.
+
+| Campaign | Locations, each +25 miles | Suggested audience |
+|---|---|---|
+| `120259972159030001` | Calicut, Kochi, Thrissur, Thiruvananthapuram (read from the "carousel 1" ad set) | Women 18–40, clothing interests, engaged shoppers |
+| `120259977474070001` | Ahmedabad, Pune, Bengaluru, Chennai, Kolkata, Lucknow (read from the "carousel 1" ad set) | Women 18–40, clothing interests, engaged shoppers |
+| `120260007794560001` | Kochi only | Women 18–31, 1% lookalike of purchase and add to cart |
+
+One question back: did the Holiday product pages show the 30% off price from 18 to 23 Dec?
