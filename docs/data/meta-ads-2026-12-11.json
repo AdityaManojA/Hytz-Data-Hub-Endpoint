@@ -1,0 +1,31 @@
+{
+  "_source": "Shopify admin ShopifyQL (human sessions, utm_medium = 'paid' = Meta ads), read 2026-12-11 14:04 IST; ad clicks from Google Sheet 'Products link clicks' (Sheet2).",
+  "ads_test": ["2026-08-18", "2026-08-24"],
+  "ads_start": "2026-10-21",
+  "_weekly_columns": ["week", "ad_sessions", "ad_orders"],
+  "paid_weekly": [
+    ["Aug 3", 0, 0], ["Aug 10", 0, 0], ["Aug 17", 473, 0], ["Aug 24", 2, 0], ["Aug 31", 0, 0],
+    ["Sep 7", 0, 0], ["Sep 14", 0, 0], ["Sep 21", 0, 0], ["Sep 28", 0, 0], ["Oct 5", 0, 0],
+    ["Oct 12", 0, 0], ["Oct 19", 1662, 6], ["Oct 26", 3394, 12], ["Nov 2", 4415, 14],
+    ["Nov 9", 1449, 11], ["Nov 16", 1514, 16], ["Nov 23", 1569, 10], ["Nov 30", 2951, 36], ["Dec 7*", 733, 10]
+  ],
+  "paid_total": {"visitors": 14459, "sessions": 18162, "cart": 823, "checkout": 394, "orders": 115},
+  "_ad_clicks_columns": ["ad (sheet name)", "meta_link_clicks", "shopify landing path or null"],
+  "ad_clicks": [
+    ["Short Nighty V-Neck Strawberry Print", 10402, "/products/short-nighty-v-neck-strawberry-print"],
+    ["Oversized Blue", 2422, "/products/oversized-blue"],
+    ["Women Collection Page 2", 2399, "/collections/women"],
+    ["Crepe PJ Set Rose Cream", 2082, "/products/crepe-pj-set-rose-cream"],
+    ["Buttercup Nighty", 1571, "/products/buttercup-nighty"],
+    ["Cotton PJ Set Heart Print", 1085, "/products/cotton-pj-set-with-shorts-heart-print"],
+    ["Cream PJ Set Rabbit", 639, "/products/cream-pj-set-rabbit"],
+    ["Carousel (10 PJ sets)", 367, null],
+    ["Cloud Cotton Shorts", 407, "/products/cloud-cotton-shorts"],
+    ["Short Nighty", 402, "/products/short-nighty"],
+    ["Carousel (10 shorts/capri)", 240, null],
+    ["Crew Neck Cotton Shorts Floral Cream", 237, null],
+    ["Lip Love Lacy Shorty Purple", 168, "/products/lip-love-lacy-shorty-purple"],
+    ["Thread PJ Set Black", 99, "/products/thread-pj-set-black"],
+    ["Short Nighty V-Neck Smiley Pink", 76, "/products/short-nighty-v-neck-smiley-pink"]
+  ]
+}

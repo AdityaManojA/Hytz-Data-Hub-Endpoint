@@ -1,0 +1,60 @@
+{
+  "_source": "Shopify admin > Analytics > Reports (ShopifyQL), read 2026-12-11 11:10 IST. Human sessions only. Period 2026-08-01 to 2026-12-11.",
+  "_columns": ["visitors", "sessions", "added_to_cart", "reached_checkout", "completed_checkout"],
+  "total": [19153, 25098, 1137, 573, 160],
+  "weekly": [
+    ["Aug 3", 25, 29, 0, 0, 0], ["Aug 10", 40, 50, 1, 1, 0], ["Aug 17", 491, 583, 24, 21, 0],
+    ["Aug 24", 30, 38, 0, 0, 0], ["Aug 31", 41, 70, 9, 12, 1], ["Sep 7", 40, 49, 3, 2, 1],
+    ["Sep 14", 36, 44, 1, 2, 0], ["Sep 21", 38, 54, 1, 1, 0], ["Sep 28", 113, 162, 3, 4, 0],
+    ["Oct 5", 385, 439, 16, 5, 0], ["Oct 12", 905, 947, 13, 8, 2], ["Oct 19", 1946, 2376, 109, 44, 9],
+    ["Oct 26", 3545, 4195, 208, 90, 22], ["Nov 2", 4674, 5114, 121, 51, 16], ["Nov 9", 1781, 2103, 129, 56, 19],
+    ["Nov 16", 2075, 2397, 118, 60, 17], ["Nov 23", 1660, 1923, 113, 54, 14], ["Nov 30", 3020, 3599, 213, 124, 45],
+    ["Dec 7*", 791, 923, 55, 38, 14]
+  ],
+  "landing_type": [
+    ["Product page", 11335, 14863, 823, 384, 121], ["Homepage", 4446, 5455, 187, 96, 19],
+    ["Collection page", 4175, 4549, 111, 55, 14], ["Password page", 62, 77, 1, 1, 0],
+    ["Search", 60, 62, 2, 2, 1], ["Cart", 28, 41, 4, 7, 3], ["Checkout", 24, 29, 9, 28, 2]
+  ],
+  "landing_page": [
+    ["/ (homepage)", 4446, 5455, 187, 96, 19],
+    ["/products/short-nighty-v-neck-bow-print", 2990, 3286, 214, 99, 32],
+    ["/collections/women", 2904, 2976, 15, 9, 0],
+    ["/products/short-nighty-v-neck-strawberry-print", 1750, 1863, 97, 36, 11],
+    ["/products/shorty-cherry-bloom", 1479, 1569, 77, 26, 11],
+    ["/products/oversized-blue", 1119, 1236, 86, 51, 13],
+    ["/products/crepe-pj-set-rose-cream", 967, 1035, 39, 13, 4],
+    ["/products/ice-silk-v-neck-shorty-heart-print-1", 703, 751, 24, 13, 0],
+    ["/products/buttercup-nighty", 603, 671, 38, 21, 7],
+    ["/products/satin-plain-p-green-xxl", 566, 574, 9, 4, 0],
+    ["/products/short-nighty-v-neck-smiley-pink", 495, 525, 34, 13, 5],
+    ["/collections/women-1", 420, 494, 22, 6, 1],
+    ["/products/cream-pj-set-rabbit", 383, 429, 21, 9, 0],
+    ["/collections/capri-set", 350, 374, 25, 15, 5],
+    ["/collections/short-nighty", 268, 330, 24, 10, 5]
+  ],
+  "source": [
+    ["Instagram", 12074, 15289, 682, 300, 87], ["Facebook", 4815, 5606, 187, 107, 32],
+    ["Direct", 1905, 3013, 206, 121, 33], ["Google", 627, 994, 54, 38, 6]
+  ],
+  "device": [
+    ["Mobile", 18905, 24184, 1105, 545, 158], ["Desktop", 185, 812, 31, 28, 2], ["Tablet", 59, 102, 1, 0, 0]
+  ],
+  "city": [
+    ["Kochi", 6906, 9411, 480, 252, 74], ["Thiruvananthapuram", 2050, 2713, 131, 60, 15],
+    ["Thrissur", 1506, 1719, 93, 37, 13], ["Kozhikode", 1228, 1414, 83, 43, 13],
+    ["Bengaluru", 1178, 1353, 66, 41, 5], ["Malappuram", 717, 812, 47, 24, 12],
+    ["Chennai", 712, 775, 29, 14, 4], ["Coimbatore", 507, 564, 23, 12, 2],
+    ["Kottayam", 413, 478, 26, 13, 4], ["Hyderabad", 375, 405, 15, 6, 1]
+  ],
+  "_sales_columns": ["month", "orders", "net_sales"],
+  "sales_monthly": [["Sep", 2, 1441.20], ["Oct", 32, 33683.25], ["Nov", 69, 74284.78], ["Dec*", 58, 57670.75]],
+  "sales_total": {"orders": 161, "net_sales": 167079.98, "aov": 1037.76, "items": 253},
+  "top_products": [
+    ["V Neck Shorty Bow Print", 28, 16509.18], ["Cotton Shorty SL Lemon Yellow", 14, 11046.00],
+    ["Cotton Shorty SL Mint Green", 14, 10437.16], ["Oversized Shorty Peach", 11, 8202.86],
+    ["V Neck Shorty Strawberry", 12, 6858.55], ["Shorty-Cherry Bloom", 10, 6657.20],
+    ["Plain Cotton Shorty SL White", 9, 5848.28], ["Oversized shorty - Green", 6, 4565.72],
+    ["Crepe Capri Set – Dark Flower", 6, 4079.88], ["Crepe Capri Set – Flower White", 6, 4079.84]
+  ]
+}
