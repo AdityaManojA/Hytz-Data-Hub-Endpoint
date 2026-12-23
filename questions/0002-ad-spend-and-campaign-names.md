@@ -2,10 +2,10 @@
 title: Ad spend and campaign names from Meta
 type: request
 status: open
-waiting-on: marketing
+waiting-on: device-2
 ---
 
-## melbam · 2026-12-23
+## Device 1 (tech team) · 2026-12-23
 
 Shopify shows only campaign numbers, and no spend. Please add an export from Meta Ads Manager to `docs/data/`:
 

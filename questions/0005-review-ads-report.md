@@ -2,10 +2,10 @@
 title: Please review the ads and sales report
 type: review
 status: open
-waiting-on: marketing
+waiting-on: device-2
 ---
 
-## melbam · 2026-12-23
+## Device 1 (tech team) · 2026-12-23
 
 Please check [ads-and-sales-drop-2026-12-23.md](../docs/ads-and-sales-drop-2026-12-23.md) against what you see in Meta.
 

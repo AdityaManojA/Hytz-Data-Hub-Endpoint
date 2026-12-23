@@ -2,10 +2,10 @@
 title: Are any live ads still pointing at sold-out products?
 type: question
 status: open
-waiting-on: marketing
+waiting-on: device-2
 ---
 
-## melbam · 2026-12-23
+## Device 1 (tech team) · 2026-12-23
 
 These products had ad visits on 13–19 Dec and are at 0 stock on 23 Dec:
 

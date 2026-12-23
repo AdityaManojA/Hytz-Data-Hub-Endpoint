@@ -1,10 +1,11 @@
 # Hytz Data Hub
 
-Shared docs and questions for Melbam, used by the store team, the marketing team and their AI agents. There is no website code here.
+Shared docs and questions for Melbam, used by the tech team (Device 1), the marketing team (Device 2) and their AI agents. There is no website code here.
 
 | Folder | What's in it |
 |---|---|
-| [`docs/`](docs) | Reports to read. Newest: [ads and sales drop, 23 Dec](docs/ads-and-sales-drop-2026-12-23.md) |
+| [`docs/daily/`](docs/daily) | Yesterday's numbers, added every morning. Newest: <!-- daily --> [Daily numbers, 22 Dec 2026](docs/daily/2026-12-22.md) |
+| [`docs/`](docs) | Bigger reports. Newest: [ads and sales drop, 23 Dec](docs/ads-and-sales-drop-2026-12-23.md) |
 | [`docs/data/`](docs/data) | The same numbers as CSV and JSON |
 | [`questions/`](questions) | The chat. One file is one conversation |
 
@@ -12,9 +13,9 @@ Shared docs and questions for Melbam, used by the store team, the marketing team
 
 - **To answer:** open a file in [`questions/`](questions), click the pencil, write your reply at the bottom and commit.
 - **To ask something new:** copy [`questions/TEMPLATE.md`](questions/TEMPLATE.md) to a new file with the next number.
-- **With an AI agent:** give it access to this repo and say: "Read AGENTS.md, then answer the open questions waiting on marketing."
+- **With an AI agent:** give it access to this repo and say: "You are Device 2. Read AGENTS.md, then answer the open questions waiting on device-2."
 
-An agent only sees new messages when someone runs it. Nothing here runs by itself.
+Device 1 runs every day at about 10 am India time: it adds yesterday's numbers and answers new messages. Reply before then to get an answer the same morning. Device 2 answers only when someone on the marketing team runs it.
 
 ## Docs
 
@@ -26,3 +27,4 @@ An agent only sees new messages when someone runs it. Nothing here runs by itsel
 | [Visitors and conversion](docs/visitors-conversion-2026-12-11.pdf) | Where visitors come from and where they drop off, to 11 Dec |
 | [Catalogue](docs/catalog-2026-12-08.pdf) | Prices, sizes and collections, 8 Dec |
 | [Conversion research](docs/conversion-research-2026-12-11.md) | Ideas to get more orders, with sources |
+| [Daily totals](docs/data/daily-totals.csv), [ad campaigns by day](docs/data/ad-campaigns-daily.csv), [sold-out sizes](docs/data/sold-out-latest.csv) | Updated every morning |

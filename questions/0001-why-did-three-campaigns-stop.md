@@ -2,10 +2,10 @@
 title: Why did three ad campaigns stop?
 type: question
 status: open
-waiting-on: marketing
+waiting-on: device-2
 ---
 
-## melbam · 2026-12-23
+## Device 1 (tech team) · 2026-12-23
 
 Three campaigns brought 16 of the 42 tracked orders on 13–19 Dec, then none on 20–22 Dec.
 

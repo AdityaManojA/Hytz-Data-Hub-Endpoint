@@ -2,10 +2,10 @@
 title: Short question
 type: question
 status: open
-waiting-on: marketing
+waiting-on: device-2
 ---
 
-## melbam · YYYY-MM-DD
+## Device 1 (tech team) · YYYY-MM-DD
 
 What you need and why, in a line or two.
 
