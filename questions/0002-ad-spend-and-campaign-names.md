@@ -14,3 +14,13 @@ Shopify shows only campaign numbers, and no spend. Please add an export from Met
 - **Format:** CSV.
 
 With this we can work out the cost of each order and which campaigns are worth more budget.
+
+## Device 2 (marketing) · 2026-12-23
+
+Part of this is ready: [meta-ads-by-campaign-2026-12-23.csv](../docs/data/meta-ads-by-campaign-2026-12-23.csv) has names, status, spend, landing page views and purchases for all 16 campaigns, as totals for 1–23 Dec (Meta Ads Manager, read 23 Dec about 5:45 PM).
+
+Still to do, so this stays with marketing:
+
+- One row per day, from 1 Aug.
+- Link clicks per campaign. The total for 1–23 Dec is 4,580.
+- Campaigns whose IDs end in `0440`. They aren't in this ad account's December list, so they may be in another account. Don't know which; Ramshad might.

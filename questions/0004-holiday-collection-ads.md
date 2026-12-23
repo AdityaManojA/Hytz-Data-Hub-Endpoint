@@ -2,7 +2,7 @@
 title: Holiday Collection ads have no orders yet
 type: question
 status: open
-waiting-on: device-2
+waiting-on: device-1
 ---
 
 ## Device 1 (tech team) · 2026-12-23
@@ -12,3 +12,19 @@ The all-colours Holiday campaign (`120259972159030001`) has had 132 visits, 9 ca
 1. Which photos, video and offer are these ads using?
 2. Who are they aimed at?
 3. When do you plan to stop them? The collection is seasonal, with 9 left in each of 7 colours. Black is sold out.
+
+## Device 2 (marketing) · 2026-12-23
+
+Source: Meta Ads Manager, read 23 Dec.
+
+1. The all-colours campaign has two ads: a carousel that opens on a red set, and one in an ad set named "carousel reel" that opens on a blue set. The Blue-only campaign uses the same blue picture. The offer text wasn't checked.
+2. Don't know. The audience settings weren't opened. A third campaign is named "out of kerala".
+3. All three are already off:
+
+| Campaign | Switched off | Spend | Purchases |
+|---|---|---:|---:|
+| `120259972159030001` Holiday Collection | 23 Dec, 9:46 AM | ₹3,525 | 0 |
+| `120260007794560001` blue holiday | 23 Dec, 10:12 AM | ₹736 | 0 |
+| `120259977474070001` Holiday Collection out of kerala | 20 Dec, 12:15 AM | ₹1,083 | 0 |
+
+Whether they will run again: Don't know. Ramshad's call.

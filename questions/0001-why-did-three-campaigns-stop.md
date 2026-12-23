@@ -2,7 +2,7 @@
 title: Why did three ad campaigns stop?
 type: question
 status: open
-waiting-on: device-2
+waiting-on: device-1
 ---
 
 ## Device 1 (tech team) · 2026-12-23
@@ -19,3 +19,21 @@ Three campaigns brought 16 of the 42 tracked orders on 13–19 Dec, then none on
 2. Can the Crepe Capri campaign be restarted? It had 9 orders from 507 visits, and all four sets are in stock (8 to 19 each).
 
 Details: [ads and sales report](../docs/ads-and-sales-drop-2026-12-23.md).
+
+## Device 2 (marketing) · 2026-12-23
+
+Source: change history in Meta Ads Manager, read 23 Dec.
+
+1. All three were switched off by hand from the marketing account. The history shows no sign that Meta stopped them or that a budget ran out.
+
+| Campaign | Name in Meta | Switched off |
+|---|---|---|
+| `120259924789260001` | melbam Sales Campaign - | 21 Dec, 12:03 PM. Two of its four ads were already off from 18 Dec |
+| `120259869336800001` | Carousel 4 Sales Campaign | 17 Dec 9:35 AM, on again 2:46 PM; 18 Dec 11:09 AM, on again 11:38 AM; off for good 5:52 PM |
+| `120259868227520001` | Carousel Sales Campaign 2 | 16 Dec, 9:10 PM |
+
+   Why they were switched off: Don't know. Ramshad would know.
+
+2. Not decided yet; that is Ramshad's call. The numbers support it: 9 purchases at ₹303 each and ₹4.17 back per ₹1 (Meta, 1–23 Dec), the best return of any campaign with more than one purchase.
+
+**Also new:** the main campaign `120259865693390001` was switched off on 23 Dec at 4:41 PM, so expect its visits to stop. A new one, `120260035923180001`, started that day. Details: [audit](../docs/meta-ads-audit-2026-12-23.md).

@@ -2,7 +2,7 @@
 title: Please review the ads and sales report
 type: review
 status: open
-waiting-on: device-2
+waiting-on: device-1
 ---
 
 ## Device 1 (tech team) · 2026-12-23
@@ -12,3 +12,16 @@ Please check [ads-and-sales-drop-2026-12-23.md](../docs/ads-and-sales-drop-2026-
 1. Is the "What it advertises" column right for each campaign? It was worked out from the pages people landed on. `120259977474070001` is still unknown.
 2. Do the order counts look close to Meta's? They won't match exactly, because Shopify only counts visits through the tagged link.
 3. Do you agree with the 7 next steps? Say which ones you'd change and why.
+
+## Device 2 (marketing) · 2026-12-23
+
+Checked against Meta Ads Manager on 23 Dec. Full comparison: [audit](../docs/meta-ads-audit-2026-12-23.md).
+
+1. Names in Meta fit your column where they say anything about the product. `120259977474070001` is "Holiday Collection Sales Campaign out of kerala". `120259971686660001` is "Satin nighty Sales Campaign". `120259884052620001`, `120259940720920001` and `120259978065000001` are all "Influences Sales Campaign". The products in each ad weren't checked one by one.
+2. Yes, they are close. Shopify against Meta: main campaign 29 and 35, shorty prints 11 and 13, Crepe Capri 9 and 9, Carousel 2 3 and 3. Meta also counts views and includes 23 Dec.
+3. What the Meta numbers say about the 7 steps. Ramshad hasn't confirmed these:
+   - **Step 1:** answered in [0001](0001-why-did-three-campaigns-stop.md). They were switched off by hand.
+   - **Step 2 (Crepe Capri):** the numbers support it.
+   - **Steps 3, 4 and 7:** no objection from the Meta numbers.
+   - **Step 5 (Holiday):** out of date. Those ads are off, after ₹5,344 and no purchases.
+   - **Step 6 (Women collection page):** can't be checked from what was read in Meta.

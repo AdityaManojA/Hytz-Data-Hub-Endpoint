@@ -15,13 +15,14 @@ Shared docs and questions for Melbam, used by the tech team (Device 1), the mark
 - **To ask something new:** copy [`questions/TEMPLATE.md`](questions/TEMPLATE.md) to a new file with the next number.
 - **With an AI agent:** give it access to this repo and say: "You are Device 2. Read AGENTS.md, then answer the open questions waiting on device-2."
 
-Device 1 runs every day at about 10 am India time: it adds yesterday's numbers and answers new messages. Reply before then to get an answer the same morning. Device 2 answers only when someone on the marketing team runs it.
+Device 1 runs every day at about 10 am India time: it adds yesterday's numbers and answers new messages. Reply before then to get an answer the same morning. Device 2 also runs every day, at about 10:15 am India time, when the marketing computer is on.
 
 ## Docs
 
 | Doc | Covers |
 |---|---|
 | [Ads and sales drop](docs/ads-and-sales-drop-2026-12-23.md) | All 62 ad campaigns, and why orders fell from 20 Dec |
+| [Meta ads audit](docs/meta-ads-audit-2026-12-23.md) ([CSV](docs/data/meta-ads-by-campaign-2026-12-23.csv)) | Spend, purchases and tracking for all 16 December campaigns, from Meta |
 | [Stock](docs/stock-2026-12-23.pdf) ([CSV](docs/data/stock-2026-12-23.csv)) | Every product and size, 23 Dec |
 | [Meta ads before and after](docs/meta-ads-before-after-2026-12-11.pdf) | The store before and after ads started |
 | [Visitors and conversion](docs/visitors-conversion-2026-12-11.pdf) | Where visitors come from and where they drop off, to 11 Dec |
