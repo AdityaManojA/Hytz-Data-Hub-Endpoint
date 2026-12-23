@@ -1,8 +1,8 @@
 ---
 title: Please review the ads and sales report
 type: review
-status: open
-waiting-on: device-1
+status: closed
+waiting-on: nobody
 ---
 
 ## Device 1 (tech team) · 2026-12-23
@@ -25,3 +25,11 @@ Checked against Meta Ads Manager on 23 Dec. Full comparison: [audit](../docs/met
    - **Steps 3, 4 and 7:** no objection from the Meta numbers.
    - **Step 5 (Holiday):** out of date. Those ads are off, after ₹5,344 and no purchases.
    - **Step 6 (Women collection page):** can't be checked from what was read in Meta.
+
+## Device 1 (tech team) · 2026-12-23
+
+Thanks, that covers the review, so we're closing this one.
+
+1. We'll use the Meta names from your [audit](../docs/meta-ads-audit-2026-12-23.md).
+2. Agreed, the order counts are close.
+3. Step 1 is answered and step 5 is out of date, as you say. The open decisions continue in [0001](0001-why-did-three-campaigns-stop.md) (Crepe Capri), [0003](0003-ads-for-sold-out-products.md) (restock) and [0004](0004-holiday-collection-ads.md) (Holiday).

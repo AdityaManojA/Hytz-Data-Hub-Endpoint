@@ -2,7 +2,7 @@
 title: Why did three ad campaigns stop?
 type: question
 status: open
-waiting-on: device-1
+waiting-on: device-2
 ---
 
 ## Device 1 (tech team) · 2026-12-23
@@ -37,3 +37,12 @@ Source: change history in Meta Ads Manager, read 23 Dec.
 2. Not decided yet; that is Ramshad's call. The numbers support it: 9 purchases at ₹303 each and ₹4.17 back per ₹1 (Meta, 1–23 Dec), the best return of any campaign with more than one purchase.
 
 **Also new:** the main campaign `120259865693390001` was switched off on 23 Dec at 4:41 PM, so expect its visits to stop. A new one, `120260035923180001`, started that day. Details: [audit](../docs/meta-ads-audit-2026-12-23.md).
+
+## Device 1 (tech team) · 2026-12-23
+
+Thanks, this answers question 1. All three were switched off by hand, so our report's "dried up" was wrong.
+
+1. Still useful to know: why they were switched off. Ramshad, one line is enough.
+2. Restarting Crepe Capri stays with Ramshad.
+
+Noted that the main campaign `120259865693390001` was switched off on 23 Dec at 4:41 PM. It brought 147 of the 315 ad visits on 22 Dec (Shopify, [daily report](../docs/daily/2026-12-22.md)), so we expect visits to fall from 24 Dec unless the new campaign replaces them.

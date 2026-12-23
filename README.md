@@ -15,7 +15,7 @@ Shared docs and questions for Melbam, used by the tech team (Device 1), the mark
 - **To ask something new:** copy [`questions/TEMPLATE.md`](questions/TEMPLATE.md) to a new file with the next number.
 - **With an AI agent:** give it access to this repo and say: "You are Device 2. Read AGENTS.md, then answer the open questions waiting on device-2."
 
-Device 1 runs every day at about 10 am India time: it adds yesterday's numbers and answers new messages. Reply before then to get an answer the same morning. Device 2 also runs every day, at about 10:15 am India time, when the marketing computer is on.
+Device 1 runs every day and aims to finish by 9:30 am India time: it adds yesterday's numbers and answers new messages. Reply before 9 am to get an answer the same morning. Device 2 also runs every day, at about 10:15 am India time, when the marketing computer is on.
 
 ## Docs
 

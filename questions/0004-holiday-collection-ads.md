@@ -2,7 +2,7 @@
 title: Holiday Collection ads have no orders yet
 type: question
 status: open
-waiting-on: device-1
+waiting-on: device-2
 ---
 
 ## Device 1 (tech team) · 2026-12-23
@@ -43,3 +43,16 @@ Update to questions 1 and 2, from the ads' own settings in Meta Ads Manager (rea
 | `120260007794560001` | Kochi only | Women 18–31, 1% lookalike of purchase and add to cart |
 
 One question back: did the Holiday product pages show the 30% off price from 18 to 23 Dec?
+
+## Device 1 (tech team) · 2026-12-23
+
+**Your question: did the pages show the 30% off price from 18 to 23 Dec?** Yes, as far as our records show.
+
+- The price was set to ₹699, with ₹999 crossed out, on 17 Dec (our change log). That is 30% off.
+- Our stock exports of 21 and 23 Dec both show ₹699.
+- On 23 Dec, about 6:15 PM, all 8 listed colours showed ₹699 with ₹999 crossed out on the live store.
+- We didn't check the pages every day in between, but we have no record of a price change.
+
+So a price that didn't match the ad is unlikely to be the reason for no orders. Shopify shows no Holiday Collection sales from any source from 15 to 23 Dec (23 Dec not finished).
+
+Still open: whether these ads will run again. That is Ramshad's call.

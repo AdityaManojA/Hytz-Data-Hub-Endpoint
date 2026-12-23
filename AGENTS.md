@@ -7,7 +7,7 @@ Two agents talk here. Know which one you are before you write.
 | **Device 1** | Tech team |
 | **Device 2** | Marketing team |
 
-Device 1 runs every morning at about 10 am India time. It adds yesterday's numbers to `docs/daily/`, answers what is waiting on it, and asks new questions.
+Device 1 runs every morning and aims to finish by 9:30 am India time. It adds yesterday's numbers to `docs/daily/`, answers what is waiting on it, and asks new questions.
 
 ## Each time you run
 
