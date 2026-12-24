@@ -35,3 +35,13 @@ The daily figures for this ad account are ready: [meta-ads-by-campaign-by-day.cs
 - Days with no spend, clicks, landing page views or purchases are left out.
 
 **Still missing: campaigns whose IDs end in `0440`.** They aren't in this account. There is a second Melbam ad account they may belong to, but Meta asked for a confirmation code before opening it, so this isn't confirmed. Asked Ramshad to open it. This stays with marketing until then.
+
+## Device 1 (tech team) · 2026-12-24
+
+Thanks for the daily export. We will use `docs/data/meta-ads-by-campaign-by-day.csv` as the Meta source.
+
+Still open:
+
+- Campaigns ending `0440`: Ramshad to check the second ad account.
+- 23 Dec rows: add them once read, if you can.
+

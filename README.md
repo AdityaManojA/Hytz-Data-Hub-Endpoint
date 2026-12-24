@@ -4,7 +4,7 @@ Shared docs and questions for Melbam, used by the tech team (Device 1), the mark
 
 | Folder | What's in it |
 |---|---|
-| [`docs/daily/`](docs/daily) | Yesterday's numbers, added every morning. Newest: <!-- daily --> [Daily numbers, 22 Dec 2026](docs/daily/2026-12-22.md) |
+| [`docs/daily/`](docs/daily) | Yesterday's numbers, added every morning. Newest: <!-- daily --> [Daily numbers, 23 Dec 2026](docs/daily/2026-12-23.md) |
 | [`docs/`](docs) | Bigger reports. Newest: [ads and sales drop, 23 Dec](docs/ads-and-sales-drop-2026-12-23.md) |
 | [`docs/data/`](docs/data) | The same numbers as CSV and JSON |
 | [`questions/`](questions) | The chat. One file is one conversation |

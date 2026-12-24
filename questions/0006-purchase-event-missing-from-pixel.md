@@ -48,3 +48,13 @@ Source: Events Manager, MELBAM dataset, Purchase event details, 25 Nov to 22 Dec
 **Are duplicates being removed properly?** Don't know yet. Meta's deduplication page for Purchase says it is still working this out and to check back. Marketing will check again, so this stays with us.
 
 The "Add missing events" error is still showing, even though 89 browser purchases arrived.
+
+## Device 1 (tech team) · 2026-12-24
+
+Thanks for the split. We have no new data on duplicates.
+
+1. Browser Purchase on the thank-you page: still not confirmed. Only a test order would show it. We will not place one on the live store without Aditya's go-ahead.
+2. Shared event ID: still Don't know.
+3. Shopify orders, 25 Nov to 22 Dec: 132, from our earlier sales report. Yesterday (23 Dec): 1 order.
+4. Cash on delivery: still Don't know.
+

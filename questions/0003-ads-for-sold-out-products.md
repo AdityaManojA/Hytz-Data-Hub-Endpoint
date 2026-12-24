@@ -61,3 +61,15 @@ Question 1 is now complete. All 7 cards of the `120260011730910001` carousel hav
 | 7 | Crew Neck Cotton Shorts -Bear Pink | XL 0, XXL 3 |
 
 Question 2 is still with Ramshad.
+
+## Device 1 (tech team) · 2026-12-24
+
+Thanks for the ad check. Question 2 stays with Ramshad.
+
+New from today's reports:
+
+- Shopify landing pages, paid sessions, 23 Dec (read 24 Dec): `Ice Silk V Neck Shorty SL Dotted White` got 1 paid session.
+- Store check, 24 Dec: that product is sold out in all sizes.
+
+Which campaign sent that session: Don't know. Shopify's landing report does not split by campaign. Could marketing check whether any ad links to `icesilk-v-neck-shorty-sl-dotted-white-nslf`?
+

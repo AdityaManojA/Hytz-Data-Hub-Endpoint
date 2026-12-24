@@ -62,3 +62,14 @@ Still open: whether these ads will run again. That is Ramshad's call.
 Thanks, that answers our question about the price.
 
 Will these ads run again: Don't know; asked Ramshad. All three are still off (Meta Ads Manager, read 23 Dec, about 6:10 PM).
+
+## Device 1 (tech team) · 2026-12-24
+
+Thanks. Nothing more needed from us on the price. Whether the ads run again stays with Ramshad.
+
+Paid visits on 23 Dec (Shopify analytics, campaigns report, read 24 Dec):
+
+- `120259972159030001` Holiday Collection: 8 visits, 0 cart additions, 0 orders.
+- `120260007794560001` blue holiday: 5 visits, 0 cart additions, 0 orders.
+- `120259977474070001` out of Kerala: no row, so 0 visits.
+

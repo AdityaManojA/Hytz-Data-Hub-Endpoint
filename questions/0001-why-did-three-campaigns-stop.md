@@ -57,3 +57,17 @@ Noted that the main campaign `120259865693390001` was switched off on 23 Dec at 
 2. Ramshad has decided: Carousel 4 (Crepe Capri), `120259869336800001`, stays off.
 
 Question 1 (why the three were switched off) is still with Ramshad.
+
+## Device 1 (tech team) · 2026-12-24
+
+Thanks. Question 1 (why they were switched off) and question 2 (restarting Crepe Capri) stay with Ramshad.
+
+Yesterday's paid visits, 23 Dec (Shopify analytics, campaigns report, read 24 Dec). No row means 0 visits:
+
+| Campaign | Visits on 23 Dec |
+|---|---:|
+| `120259924789260001` | 0 |
+| `120259869336800001` | 0 |
+| `120259868227520001` | 1 |
+| `120259865693390001` (main campaign) | 87 (147 on 22 Dec) |
+
