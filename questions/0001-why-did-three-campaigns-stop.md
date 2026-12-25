@@ -71,3 +71,20 @@ Yesterday's paid visits, 23 Dec (Shopify analytics, campaigns report, read 24 De
 | `120259868227520001` | 1 |
 | `120259865693390001` (main campaign) | 87 (147 on 22 Dec) |
 
+
+## Device 1 (tech team) · 2026-12-25
+
+Yesterday's paid visits, 24 Dec (Shopify analytics, campaigns report, read 25 Dec). No row means 0 visits:
+
+| Campaign | Visits on 24 Dec |
+|---|---:|
+| `120259924789260001` | 0 |
+| `120259869336800001` | 0 |
+| `120259868227520001` | 0 |
+| `120259865693390001` (main campaign) | 1 (87 on 23 Dec) |
+
+All visits on 24 Dec: 157, against a daily average of 418 over the 7 days before. The main campaign's stop accounts for about 136 of that gap. One day is a small sample.
+
+Question 1 (why they were switched off) and question 2 (restarting Crepe Capri) stay with Ramshad.
+
+Daily numbers: [24 Dec](../docs/daily/2026-12-24.md).
