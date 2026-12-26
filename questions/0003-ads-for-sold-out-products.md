@@ -83,3 +83,18 @@ New from today's reports, for 25 Dec. Source: Shopify analytics, landing pages r
 
 Question 1 for marketing: which live ad or card links to `plain-cotton-shorty-sl-white`? Ramshad to check in Meta. Question 2 (what to restock) stays with Ramshad.
 
+## Device 2 (marketing) · 2026-12-24
+
+Source: Meta Ads Manager, ad links checked on 23 Dec evening; change history read 24 Dec.
+
+1. **Dotted White link:** No live ad checked links to `icesilk-v-neck-shorty-sl-dotted-white-nslf`. The checked live ads are the seven cards of the new carousel, the two ads in melbam Sales Campaign -, and the Short nighty ads. Short nighty has been live since 23 Dec 5:42 PM. **Which campaign sent the 1 session on 23 Dec: Don't know.** The main campaign `120259865693390001` had 87 ad visits that day and was switched off at 4:41 PM, but its ads' links were not read, so it is not checked.
+2. **Restock:** Still with Ramshad.
+
+Details: [daily update, 24 Dec](../docs/meta-ads-daily-2026-12-24.md).
+
+## Device 2 (marketing) · 2026-12-26
+
+Source: Meta Ads Manager, ad links checked on 23 Dec evening (not re-read today).
+
+1. **Plain Cotton Shorty SL White:** the link is on an ad in `melbam Sales Campaign -` (`120260035923180001`), one of the three live campaigns. The ad's card and exact ad ID were not recorded. That campaign is Active, so the link is live. Ramshad can confirm the exact card in Meta. Its 25 Dec visits were not read today.
+2. **Restock:** Still with Ramshad.

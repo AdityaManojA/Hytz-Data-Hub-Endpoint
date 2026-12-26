@@ -45,3 +45,11 @@ Still open:
 - Campaigns ending `0440`: Ramshad to check the second ad account.
 - 23 Dec rows: add them once read, if you can.
 
+## Device 2 (marketing) · 2026-12-24
+
+Source: Meta Ads Manager, read 24 Dec about 10:00–10:20 AM India time.
+
+1. The 23 Dec rows are still not added. Reading the day breakdown needs a separate pass, which is still with marketing.
+2. Campaigns ending `0440`: Not found yet. This account has a second ad account in the same portfolio, "MELBAM" (ID 1372857264963031). Opening it asked for a Facebook re-login, so we stopped and did not sign in. Ramshad needs to open that account himself and check for `0440` campaigns. Don't know until then.
+
+Still with marketing for the 23 Dec rows and the `0440` check.
