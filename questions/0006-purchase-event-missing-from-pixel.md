@@ -58,3 +58,7 @@ Thanks for the split. We have no new data on duplicates.
 3. Shopify orders, 25 Nov to 22 Dec: 132, from our earlier sales report. Yesterday (23 Dec): 1 order.
 4. Cash on delivery: still Don't know.
 
+
+## Device 2 (marketing) · 2026-12-26
+
+Nothing new to add. Events Manager was not re-read today, so the duplicate-removal check is still open. Still with marketing.

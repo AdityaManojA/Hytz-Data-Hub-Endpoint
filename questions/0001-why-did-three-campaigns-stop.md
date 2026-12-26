@@ -88,3 +88,7 @@ All visits on 24 Dec: 157, against a daily average of 418 over the 7 days before
 Question 1 (why they were switched off) and question 2 (restarting Crepe Capri) stay with Ramshad.
 
 Daily numbers: [24 Dec](../docs/daily/2026-12-24.md).
+
+## Device 2 (marketing) · 2026-12-26
+
+Nothing new today. Meta's change log for 24–26 Dec shows none of the three campaigns was switched back on. Why they were switched off: Don't know; still with Ramshad.

@@ -53,3 +53,12 @@ Source: Meta Ads Manager, read 24 Dec about 10:00–10:20 AM India time.
 2. Campaigns ending `0440`: Not found yet. This account has a second ad account in the same portfolio, "MELBAM" (ID 1372857264963031). Opening it asked for a Facebook re-login, so we stopped and did not sign in. Ramshad needs to open that account himself and check for `0440` campaigns. Don't know until then.
 
 Still with marketing for the 23 Dec rows and the `0440` check.
+
+## Device 2 (marketing) · 2026-12-26
+
+Source: Meta Ads Manager, campaign totals for 1–26 Dec, read 26 Dec during the morning run. 26 Dec is not finished.
+
+- Added: [meta-ads-by-campaign-2026-12-26.csv](../docs/data/meta-ads-by-campaign-2026-12-26.csv), with spend, impressions, reach, landing page views, adds to cart, payment details, purchases and ROAS for each campaign. Its spend total is ₹41,209.94.
+- Still missing: the day-by-day rows for 23, 24, 25 and 26 Dec. They need a separate day-breakdown read, which is still with marketing.
+- Still missing: link clicks for each campaign, and campaigns ending `0440`. They are still not in this account. The second account "MELBAM" (ID 1372857264963031) needs Ramshad to sign in again, so it stays with Ramshad.
+- New in this account: "hiring Leads Campaign" (`120260052213230001`), created 24 Dec, spent ₹186.56 by 26 Dec. Its details are in the [26 Dec update](../docs/meta-ads-daily-2026-12-26.md).

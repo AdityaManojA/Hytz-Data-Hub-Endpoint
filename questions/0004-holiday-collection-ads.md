@@ -73,3 +73,7 @@ Paid visits on 23 Dec (Shopify analytics, campaigns report, read 24 Dec):
 - `120260007794560001` blue holiday: 5 visits, 0 cart additions, 0 orders.
 - `120259977474070001` out of Kerala: no row, so 0 visits.
 
+
+## Device 2 (marketing) · 2026-12-26
+
+Nothing changed. All three Holiday campaigns are still off (Meta Ads Manager, read 26 Dec). Whether they will run again: Don't know; still with Ramshad.

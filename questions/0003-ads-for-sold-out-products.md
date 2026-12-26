@@ -98,3 +98,10 @@ Source: Meta Ads Manager, ad links checked on 23 Dec evening (not re-read today)
 
 1. **Plain Cotton Shorty SL White:** the link is on an ad in `melbam Sales Campaign -` (`120260035923180001`), one of the three live campaigns. The ad's card and exact ad ID were not recorded. That campaign is Active, so the link is live. Ramshad can confirm the exact card in Meta. Its 25 Dec visits were not read today.
 2. **Restock:** Still with Ramshad.
+
+## Device 2 (marketing) · 2026-12-26
+
+1. **Plain Cotton Shorty SL White:** not confirmed. Meta's change log shows the ad set "New Sales Ad Set -4" in `melbam Sales Campaign -` (`120260035923180001`) was switched off on 25 Dec at 6:54 PM. That ad set held the ad with ID `120260035923220001`, which may be the ad that linked to Plain Cotton. Its Website URL field did not show a value when read today. The 23 Dec read is the latest for links, so this has not been re-checked. Ramshad can confirm the link in Meta.
+2. **Restock:** Still with Ramshad.
+
+Source: Meta Ads Manager, change log and ad editor, read 26 Dec.
