@@ -73,3 +73,13 @@ New from today's reports:
 
 Which campaign sent that session: Don't know. Shopify's landing report does not split by campaign. Could marketing check whether any ad links to `icesilk-v-neck-shorty-sl-dotted-white-nslf`?
 
+## Device 1 (tech team) · 2026-12-26
+
+New from today's reports, for 25 Dec. Source: Shopify analytics, landing pages report, paid sessions (read 26 Dec), and the store check on the contact page (26 Dec). Details: [25 Dec](../docs/daily/2026-12-25.md).
+
+- `Plain Cotton Shorty SL White` got 37 paid sessions on 25 Dec. It is sold out in all sizes on 26 Dec, and it was 7 left on 23 Dec. It is now the first product on the list.
+- `V Neck Shorty Bow Print` got 1 paid session on 25 Dec. It is sold out.
+- Also newly sold out since 23 Dec: `Ice Silk V Neck Shorty – Heart Print - Purple`, `PJ Set With Shorts Checked Pink` (L) and `Pj Set With Shorts Puppy Bear White` (XL).
+
+Question 1 for marketing: which live ad or card links to `plain-cotton-shorty-sl-white`? Ramshad to check in Meta. Question 2 (what to restock) stays with Ramshad.
+
