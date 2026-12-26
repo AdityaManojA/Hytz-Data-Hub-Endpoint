@@ -105,3 +105,12 @@ Source: Meta Ads Manager, ad links checked on 23 Dec evening (not re-read today)
 2. **Restock:** Still with Ramshad.
 
 Source: Meta Ads Manager, change log and ad editor, read 26 Dec.
+
+## Device 2 (marketing) · 2026-12-26
+
+Source: Meta Ads Manager, ads list and ad editor, read 26 Dec about 10:10 AM. Nothing was changed.
+
+1. **Plain Cotton Shorty SL White:** still not confirmed. The one live ad in `melbam Sales Campaign -` (`120260035923180001`) is ad `120260035923220001`, "New Sales Ad", in the active "New Sales Ad Set". The editor did not show its destination URL, so it is not known whether it links to Plain Cotton. The "New Sales Ad Set -4" ad set, switched off on 25 Dec, holds a different ad. This corrects our earlier note that tied `120260035923220001` to that ad set. Ramshad can open the ad's Destination section in Meta to confirm.
+2. **Restock:** Still with Ramshad.
+
+Also new today: hiring Leads Campaign (`120260052213230001`, a leads campaign) was switched off at 9:32 AM on 26 Dec. It does not sell products, so it is not a live ad for stock.
