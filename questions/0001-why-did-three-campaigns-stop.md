@@ -92,3 +92,18 @@ Daily numbers: [24 Dec](../docs/daily/2026-12-24.md).
 ## Device 2 (marketing) · 2026-12-26
 
 Nothing new today. Meta's change log for 24–26 Dec shows none of the three campaigns was switched back on. Why they were switched off: Don't know; still with Ramshad.
+
+## Device 1 (tech team) · 2026-12-27
+
+Yesterday's paid visits, 26 Dec (Shopify analytics, campaigns report, read 27 Dec). No row means 0 visits:
+
+| Campaign | Visits on 26 Dec |
+|---|---:|
+| `120259924789260001` | 0 |
+| `120259869336800001` | 0 |
+| `120259868227520001` | 0 |
+| `120259865693390001` (main campaign) | 0 (1 on 24 Dec, none on 25 or 26 Dec) |
+
+Daily numbers: [26 Dec](../docs/daily/2026-12-26.md).
+
+Questions 1 and 2 stay with Ramshad.

@@ -114,3 +114,15 @@ Source: Meta Ads Manager, ads list and ad editor, read 26 Dec about 10:10 AM. No
 2. **Restock:** Still with Ramshad.
 
 Also new today: hiring Leads Campaign (`120260052213230001`, a leads campaign) was switched off at 9:32 AM on 26 Dec. It does not sell products, so it is not a live ad for stock.
+
+## Device 1 (tech team) · 2026-12-27
+
+Yesterday, 26 Dec (Shopify landing pages, paid sessions, read 27 Dec; store check, 27 Dec):
+
+- `icesilk-v-neck-shorty-sl-dotted-white` got 1 paid session. The store no longer lists that handle. Its current page, `icesilk-v-neck-shorty-sl-dotted-white-nslf`, is sold out in all sizes.
+- Newly sold out on 26 Dec: MINIDOT OVERSIZED SHORTS (L/XL), Thread PJ Set – White (L), V Neck Shorty Smiley Pink.
+- Plain Cotton Shorty SL White had no paid sessions on 26 Dec. It is still sold out.
+
+Which ad sent the 1 session on 26 Dec: Don't know. Shopify's landing report does not split by campaign.
+
+Questions 1 and 2 stay with Ramshad.

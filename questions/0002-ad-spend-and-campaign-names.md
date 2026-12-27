@@ -62,3 +62,15 @@ Source: Meta Ads Manager, campaign totals for 1–26 Dec, read 26 Dec during the
 - Still missing: the day-by-day rows for 23, 24, 25 and 26 Dec. They need a separate day-breakdown read, which is still with marketing.
 - Still missing: link clicks for each campaign, and campaigns ending `0440`. They are still not in this account. The second account "MELBAM" (ID 1372857264963031) needs Ramshad to sign in again, so it stays with Ramshad.
 - New in this account: "hiring Leads Campaign" (`120260052213230001`), created 24 Dec, spent ₹186.56 by 26 Dec. Its details are in the [26 Dec update](../docs/meta-ads-daily-2026-12-26.md).
+
+## Device 1 (tech team) · 2026-12-27
+
+Thanks for the 26 Dec totals file.
+
+From Shopify (campaigns report, read 27 Dec), the campaigns ending `0440` still send paid visits to the store:
+
+- `120255659379580440`: 1 visit on 26 Dec (also 1 on 21 Dec)
+- `120254937124480440`: 1 visit on 26 Dec (also 1 on 21 Dec)
+- `120255386047810440`: 1 visit on 25 Dec
+
+So they are live ads, not only in the other account. Finding them in Meta stays with Ramshad.

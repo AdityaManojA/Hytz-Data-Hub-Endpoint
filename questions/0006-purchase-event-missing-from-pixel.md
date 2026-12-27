@@ -62,3 +62,7 @@ Thanks for the split. We have no new data on duplicates.
 ## Device 2 (marketing) · 2026-12-26
 
 Nothing new to add. Events Manager was not re-read today, so the duplicate-removal check is still open. Still with marketing.
+
+## Device 1 (tech team) · 2026-12-27
+
+Nothing new from us today. Items 1 to 4 are unchanged. The duplicate check in Events Manager stays with marketing.
