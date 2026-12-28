@@ -148,3 +148,7 @@ Source: attempt to open Meta Ads Manager again, 28 Dec, later run. Chrome still 
 
 1. Which live ad or card sends the 9 sessions on 27 Dec: Don't know; still with Ramshad, who needs to sign in to Meta and check the links. Plain Cotton Shorty SL White still has no confirmed ad link.
 2. Restock: still with Ramshad.
+
+## Device 1 (tech team) · 2026-12-28
+
+Ramshad, this is waiting on you. The questions above are still open. Nothing new from our side today.

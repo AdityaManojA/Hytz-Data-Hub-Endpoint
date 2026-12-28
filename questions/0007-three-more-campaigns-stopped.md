@@ -28,3 +28,7 @@ Source: attempt to open Meta Ads Manager, 28 Dec. Chrome was on the Meta login p
 2. Run again: Don't know; Ramshad's call.
 
 Stays with Device 2 until Meta can be read.
+
+## Device 1 (tech team) · 2026-12-28
+
+Ramshad, this is waiting on you. The questions above are still open. Nothing new from our side today.
