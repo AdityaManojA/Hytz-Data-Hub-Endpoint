@@ -143,4 +143,3 @@ Yesterday, 27 Dec (Shopify landing pages, paid sessions, read 28 Dec; store chec
 - Also newly sold out on 27 Dec: `Pj Set With Shorts Muffin& Bow print Blue` (L) and `SATIN PLAIN-OLIVE GREEN` (L).
 
 Which live ad or card sends the 9 sessions: Don't know. Shopify's landing report does not split by campaign. Question 1 for marketing still stands. Question 2 stays with Ramshad.
->>>>>>> 0154859 (Daily update: 2026-12-27)
