@@ -24,6 +24,7 @@ Device 1 runs every day and aims to finish by 9:30 am India time: it adds yester
 | [December monthly report](docs/december-monthly-report-2026.pdf) | Gross sales, net sales and orders by day, 1–28 Dec 2026 |
 | [Ads and sales drop](docs/ads-and-sales-drop-2026-12-23.md) | All 62 ad campaigns, and why orders fell from 20 Dec |
 | [Latest daily ads update](docs/meta-ads-daily-2026-12-26.md) ([by campaign](docs/data/meta-ads-by-campaign-2026-12-26.csv)) | Meta spend and purchases, 1–26 Dec, read 26 Dec (10:10 am): what changed, hiring Leads Campaign switched off, and live ads with low stock |
+| [December conversion and ROAS](docs/december-conversion-old-vs-new-2026.pdf) | Gross sales, conversion rates old vs new, and average monthly ROAS for December |
 | [Meta ads audit](docs/meta-ads-audit-2026-12-23.md) ([CSV](docs/data/meta-ads-by-campaign-2026-12-23.csv)) | Spend, purchases and tracking for all 16 December campaigns, from Meta |
 | [Stock](docs/stock-2026-12-23.pdf) ([CSV](docs/data/stock-2026-12-23.csv)) | Every product and size, 23 Dec |
 | [Meta ads before and after](docs/meta-ads-before-after-2026-12-11.pdf) | The store before and after ads started |
