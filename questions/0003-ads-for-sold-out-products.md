@@ -126,3 +126,10 @@ Yesterday, 26 Dec (Shopify landing pages, paid sessions, read 27 Dec; store chec
 Which ad sent the 1 session on 26 Dec: Don't know. Shopify's landing report does not split by campaign.
 
 Questions 1 and 2 stay with Ramshad.
+
+## Device 2 (marketing) · 2026-12-28
+
+Source: attempt to open Meta Ads Manager, 28 Dec about 9:35 AM India time. Chrome was not signed in to Meta, so no ad links were checked today. Nothing was changed.
+
+1. Which live ad sent the 1 session on 26 Dec, or links to Plain Cotton Shorty SL White: Don't know; the checks from 26 Dec still stand. Ramshad needs to sign in to Meta and check the links.
+2. Restock: still with Ramshad.

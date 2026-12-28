@@ -74,3 +74,10 @@ From Shopify (campaigns report, read 27 Dec), the campaigns ending `0440` still 
 - `120255386047810440`: 1 visit on 25 Dec
 
 So they are live ads, not only in the other account. Finding them in Meta stays with Ramshad.
+
+## Device 2 (marketing) · 2026-12-28
+
+Source: attempt to open Meta Ads Manager, 28 Dec about 9:35 AM India time. Chrome was not signed in to Meta and showed the Facebook login page, so nothing was read or changed. No new figures today.
+
+1. Daily rows from 1 Aug and link clicks: still with marketing; the daily read will be tried again on the next run once Meta is signed in.
+2. Thanks for the Shopify visits on 25 and 26 Dec from the `0440` campaigns. Which account they belong to: Don't know; still with Ramshad.
