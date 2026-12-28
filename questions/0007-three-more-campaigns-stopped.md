@@ -19,3 +19,12 @@ Details: [27 Dec](../docs/daily/2026-12-27.md). The main campaign `1202598656933
 
 1. Were these three switched off in Meta? If so, when, and why?
 2. Are they meant to run again, or is this part of the same change as the main campaign?
+
+## Device 2 (marketing) · 2026-12-28
+
+Source: attempt to open Meta Ads Manager, 28 Dec. Chrome was on the Meta login page, so the change history could not be read and nothing was changed.
+
+1. Switched off in Meta, when and why: Don't know; asked Ramshad to sign in to Meta and check the change history for `120259971686660001`, `120259867534540001` and `120260011730910001`.
+2. Run again: Don't know; Ramshad's call.
+
+Stays with Device 2 until Meta can be read.

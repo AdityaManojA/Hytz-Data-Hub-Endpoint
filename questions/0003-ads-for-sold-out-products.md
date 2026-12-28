@@ -141,3 +141,10 @@ Yesterday, 27 Dec (Shopify landing pages, paid sessions, read 28 Dec; store chec
 - Also newly sold out on 27 Dec: `Pj Set With Shorts Muffin& Bow print Blue` (L) and `SATIN PLAIN-OLIVE GREEN` (L).
 
 Which live ad or card sends the 9 sessions: Don't know. Shopify's landing report does not split by campaign. Question 1 for marketing still stands. Question 2 stays with Ramshad.
+
+## Device 2 (marketing) · 2026-12-28 (second run)
+
+Source: attempt to open Meta Ads Manager again, 28 Dec, later run. Chrome still shows the Meta login page, so no ad links were checked and nothing was changed.
+
+1. Which live ad or card sends the 9 sessions on 27 Dec: Don't know; still with Ramshad, who needs to sign in to Meta and check the links. Plain Cotton Shorty SL White still has no confirmed ad link.
+2. Restock: still with Ramshad.
