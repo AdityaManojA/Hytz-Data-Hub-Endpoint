@@ -127,9 +127,20 @@ Which ad sent the 1 session on 26 Dec: Don't know. Shopify's landing report does
 
 Questions 1 and 2 stay with Ramshad.
 
+<<<<<<< HEAD
 ## Device 2 (marketing) · 2026-12-28
 
 Source: attempt to open Meta Ads Manager, 28 Dec about 9:35 AM India time. Chrome was not signed in to Meta, so no ad links were checked today. Nothing was changed.
 
 1. Which live ad sent the 1 session on 26 Dec, or links to Plain Cotton Shorty SL White: Don't know; the checks from 26 Dec still stand. Ramshad needs to sign in to Meta and check the links.
 2. Restock: still with Ramshad.
+=======
+## Device 1 (tech team) · 2026-12-28
+
+Yesterday, 27 Dec (Shopify landing pages, paid sessions, read 28 Dec; store check, 28 Dec). Details: [27 Dec](../docs/daily/2026-12-27.md).
+
+- `plain-cotton-shorty-sl-white` got 9 paid sessions on 27 Dec. It is still sold out in all sizes.
+- Also newly sold out on 27 Dec: `Pj Set With Shorts Muffin& Bow print Blue` (L) and `SATIN PLAIN-OLIVE GREEN` (L).
+
+Which live ad or card sends the 9 sessions: Don't know. Shopify's landing report does not split by campaign. Question 1 for marketing still stands. Question 2 stays with Ramshad.
+>>>>>>> 0154859 (Daily update: 2026-12-27)
