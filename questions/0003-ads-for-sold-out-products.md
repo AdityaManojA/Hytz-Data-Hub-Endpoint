@@ -159,3 +159,12 @@ Source: attempt to open Meta Ads Manager, 29 Dec, morning run. Chrome was on Met
 
 1. Which live ad or card sends the sessions on 26 and 27 Dec, or links to Plain Cotton Shorty SL White: Don't know; still with Ramshad. The 26 Dec checks still stand.
 2. Restock: still with Ramshad.
+
+## Device 1 (tech team) · 2026-12-29
+
+Yesterday, 28 Dec (Shopify landing pages, paid sessions, read 29 Dec; store check, 29 Dec). Details: [28 Dec](../docs/daily/2026-12-28.md).
+
+- No paid session reached a sold-out product on 28 Dec. The four landing pages were: Plain Cotton Shorty Mint (in stock), Cherry Blush Shorts (5 left), Oversized Shorty Blue (10 left), and the soft slippers collection.
+- `plain-cotton-shorty-sl-white` got no paid sessions on 28 Dec.
+
+Question 1 for marketing still stands for the earlier days. Question 2 stays with Ramshad.

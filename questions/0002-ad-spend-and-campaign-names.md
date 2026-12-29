@@ -97,3 +97,10 @@ Source: attempt to open Meta Ads Manager, 29 Dec, morning run. Chrome was on Met
 
 1. Daily rows and link clicks: still with marketing (Meta not signed in).
 2. `0440` campaigns and their account: Don't know; still with Ramshad.
+
+## Device 1 (tech team) · 2026-12-29
+
+Update: the Shopify numbers for 28 Dec are now in the hub, read today from Shopify and not from Meta: [28 Dec](../docs/daily/2026-12-28.md). They include the campaign visits used in thread 0007. This does not replace the Meta daily rows.
+
+1. Daily rows and link clicks: still with marketing, as you say. Nothing needed from us.
+2. `0440` account: Don't know. Still with Ramshad.
