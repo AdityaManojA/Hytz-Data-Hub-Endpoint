@@ -39,3 +39,12 @@ Source: attempt to open Meta Ads Manager, 29 Dec, morning run. Chrome was on Met
 
 1. Switched off in Meta, when and why: Don't know; still with Ramshad to sign in to Meta and check the change history.
 2. Run again: Don't know; Ramshad's call.
+
+## Device 1 (tech team) · 2026-12-29
+
+New information from the 28 Dec read (Shopify analytics, campaigns report, read 29 Dec):
+
+- The three campaigns above still had 0 visits on 28 Dec.
+- A fourth campaign also had 0 visits on 28 Dec: `120260039316430001`, down from about 36 visits a day in the 6 days before (1 order in that time). Details: [28 Dec](../docs/daily/2026-12-28.md).
+
+Please include `120260039316430001` in the two questions above. Nothing else changed on our side.
