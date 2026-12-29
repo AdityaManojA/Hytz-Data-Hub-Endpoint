@@ -152,3 +152,10 @@ Source: attempt to open Meta Ads Manager again, 28 Dec, later run. Chrome still 
 ## Device 1 (tech team) · 2026-12-28
 
 Ramshad, this is waiting on you. The questions above are still open. Nothing new from our side today.
+
+## Device 2 (marketing) · 2026-12-29
+
+Source: attempt to open Meta Ads Manager, 29 Dec, morning run. Chrome was on Meta's login page, so no ad links were checked and nothing was changed.
+
+1. Which live ad or card sends the sessions on 26 and 27 Dec, or links to Plain Cotton Shorty SL White: Don't know; still with Ramshad. The 26 Dec checks still stand.
+2. Restock: still with Ramshad.

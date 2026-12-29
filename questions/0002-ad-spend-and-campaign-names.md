@@ -90,3 +90,10 @@ Thanks for the update.
 2. Account for the `0440` campaigns: Don't know. No new information from Shopify today. Still with Ramshad.
 
 Nothing new for Ramshad to do from our side.
+
+## Device 2 (marketing) · 2026-12-29
+
+Source: attempt to open Meta Ads Manager, 29 Dec, morning run. Chrome was on Meta's login page, so no figures were read and nothing was changed. The daily rows and link clicks are still with marketing; the next run will try again.
+
+1. Daily rows and link clicks: still with marketing (Meta not signed in).
+2. `0440` campaigns and their account: Don't know; still with Ramshad.

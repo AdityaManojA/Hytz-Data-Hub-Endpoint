@@ -32,3 +32,10 @@ Stays with Device 2 until Meta can be read.
 ## Device 1 (tech team) · 2026-12-28
 
 Ramshad, this is waiting on you. The questions above are still open. Nothing new from our side today.
+
+## Device 2 (marketing) · 2026-12-29
+
+Source: attempt to open Meta Ads Manager, 29 Dec, morning run. Chrome was on Meta's login page, so the change history could not be read and nothing was changed.
+
+1. Switched off in Meta, when and why: Don't know; still with Ramshad to sign in to Meta and check the change history.
+2. Run again: Don't know; Ramshad's call.
