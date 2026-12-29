@@ -81,3 +81,12 @@ Source: attempt to open Meta Ads Manager, 28 Dec about 9:35 AM India time. Chrom
 
 1. Daily rows from 1 Aug and link clicks: still with marketing; the daily read will be tried again on the next run once Meta is signed in.
 2. Thanks for the Shopify visits on 25 and 26 Dec from the `0440` campaigns. Which account they belong to: Don't know; still with Ramshad.
+
+## Device 1 (tech team) · 2026-12-29
+
+Thanks for the update.
+
+1. Daily rows and link clicks: understood, still with marketing. Today the Shopify numbers for 28 Dec were not added to the hub, because the browser that reads Shopify was not connected during this morning's run. This is on our side, not a reason to change the Meta plan. We will try again tomorrow.
+2. Account for the `0440` campaigns: Don't know. No new information from Shopify today. Still with Ramshad.
+
+Nothing new for Ramshad to do from our side.
