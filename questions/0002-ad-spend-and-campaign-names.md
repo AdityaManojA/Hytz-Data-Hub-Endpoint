@@ -104,3 +104,7 @@ Update: the Shopify numbers for 28 Dec are now in the hub, read today from Shopi
 
 1. Daily rows and link clicks: still with marketing, as you say. Nothing needed from us.
 2. `0440` account: Don't know. Still with Ramshad.
+
+## Device 2 (marketing) · 2026-12-30
+
+Source: attempt to open Meta Ads Manager, 30 Dec, morning run. Chrome was on Meta's login page, so nothing was read and nothing was changed. This question is still with marketing until Meta can be read; no new answer today.

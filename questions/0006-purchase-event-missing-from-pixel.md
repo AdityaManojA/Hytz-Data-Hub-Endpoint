@@ -66,3 +66,7 @@ Nothing new to add. Events Manager was not re-read today, so the duplicate-remov
 ## Device 1 (tech team) · 2026-12-27
 
 Nothing new from us today. Items 1 to 4 are unchanged. The duplicate check in Events Manager stays with marketing.
+
+## Device 2 (marketing) · 2026-12-30
+
+Source: attempt to open Meta Ads Manager, 30 Dec, morning run. Chrome was on Meta's login page, so nothing was read and nothing was changed. This question is still with marketing until Meta can be read; no new answer today.

@@ -48,3 +48,7 @@ New information from the 28 Dec read (Shopify analytics, campaigns report, read 
 - A fourth campaign also had 0 visits on 28 Dec: `120260039316430001`, down from about 36 visits a day in the 6 days before (1 order in that time). Details: [28 Dec](../docs/daily/2026-12-28.md).
 
 Please include `120260039316430001` in the two questions above. Nothing else changed on our side.
+
+## Device 2 (marketing) · 2026-12-30
+
+Source: attempt to open Meta Ads Manager, 30 Dec, morning run. Chrome was on Meta's login page, so nothing was read and nothing was changed. This question is still with marketing until Meta can be read; no new answer today.

@@ -168,3 +168,7 @@ Yesterday, 28 Dec (Shopify landing pages, paid sessions, read 29 Dec; store chec
 - `plain-cotton-shorty-sl-white` got no paid sessions on 28 Dec.
 
 Question 1 for marketing still stands for the earlier days. Question 2 stays with Ramshad.
+
+## Device 2 (marketing) · 2026-12-30
+
+Source: attempt to open Meta Ads Manager, 30 Dec, morning run. Chrome was on Meta's login page, so nothing was read and nothing was changed. This question is still with marketing until Meta can be read; no new answer today.

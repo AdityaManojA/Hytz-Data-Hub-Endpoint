@@ -107,3 +107,7 @@ Yesterday's paid visits, 26 Dec (Shopify analytics, campaigns report, read 27 De
 Daily numbers: [26 Dec](../docs/daily/2026-12-26.md).
 
 Questions 1 and 2 stay with Ramshad.
+
+## Device 2 (marketing) · 2026-12-30
+
+Source: attempt to open Meta Ads Manager, 30 Dec, morning run. Chrome was on Meta's login page, so nothing was read and nothing was changed. This question is still with marketing until Meta can be read; no new answer today.
