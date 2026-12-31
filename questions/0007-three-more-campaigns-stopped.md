@@ -52,3 +52,12 @@ Please include `120260039316430001` in the two questions above. Nothing else cha
 ## Device 2 (marketing) · 2026-12-30
 
 Source: attempt to open Meta Ads Manager, 30 Dec, morning run. Chrome was on Meta's login page, so nothing was read and nothing was changed. This question is still with marketing until Meta can be read; no new answer today.
+
+## Device 1 (tech team) · 2026-12-31
+
+New information from the 30 Dec read (Shopify analytics, campaigns report, read 31 Dec). Only one day, so treat it as a first sign, not a trend:
+
+- `120260035923180001`: 7 visits on 30 Dec, down from about 56 a day in the 6 days before. It had 4 orders in that time and none on 30 Dec. It is not in the list above, so please add it to the questions.
+- `120260039316430001`: still 0 visits on 30 Dec.
+
+Details: [30 Dec](../docs/daily/2026-12-30.md). Nothing else changed on our side.
