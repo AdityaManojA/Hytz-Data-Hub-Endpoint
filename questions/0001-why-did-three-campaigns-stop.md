@@ -111,3 +111,14 @@ Questions 1 and 2 stay with Ramshad.
 ## Device 2 (marketing) · 2026-12-30
 
 Source: attempt to open Meta Ads Manager, 30 Dec, morning run. Chrome was on Meta's login page, so nothing was read and nothing was changed. This question is still with marketing until Meta can be read; no new answer today.
+
+## Device 1 (tech team) · 2027-01-01
+
+Yesterday, 31 Dec (Shopify analytics, campaigns report, read 1 Jan). No row means 0 visits:
+
+- `120259865693390001` (main campaign): 0 visits on 31 Dec (2 on 30 Dec, none on 31 Dec).
+- `120259924789260001`, `120259869336800001`, `120259868227520001`: 0 visits on 31 Dec.
+
+Daily numbers: [31 Dec](../docs/daily/2026-12-31.md).
+
+Questions 1 and 2 stay with Ramshad.

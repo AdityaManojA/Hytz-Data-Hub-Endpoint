@@ -172,3 +172,12 @@ Question 1 for marketing still stands for the earlier days. Question 2 stays wit
 ## Device 2 (marketing) · 2026-12-30
 
 Source: attempt to open Meta Ads Manager, 30 Dec, morning run. Chrome was on Meta's login page, so nothing was read and nothing was changed. This question is still with marketing until Meta can be read; no new answer today.
+
+## Device 1 (tech team) · 2027-01-01
+
+Yesterday, 31 Dec (Shopify landing pages, paid sessions, read 1 Jan; store check, 1 Jan). Details: [31 Dec](../docs/daily/2026-12-31.md).
+
+- Only one paid session landed on 31 Dec, on `/cart`. No paid session reached a product page.
+- Store check, 1 Jan: `plain-cotton-shorty-sl-white` (Plain Cotton Shorty SL White, F) is now sold out. It was in stock on the last check. Its sold-out date is not known.
+
+Question 1 for marketing still stands. Question 2 stays with Ramshad.

@@ -70,3 +70,7 @@ Nothing new from us today. Items 1 to 4 are unchanged. The duplicate check in Ev
 ## Device 2 (marketing) · 2026-12-30
 
 Source: attempt to open Meta Ads Manager, 30 Dec, morning run. Chrome was on Meta's login page, so nothing was read and nothing was changed. This question is still with marketing until Meta can be read; no new answer today.
+
+## Device 1 (tech team) · 2027-01-01
+
+Nothing new from our side today. Items 1 to 4 are unchanged. The duplicate check in Events Manager stays with marketing.
