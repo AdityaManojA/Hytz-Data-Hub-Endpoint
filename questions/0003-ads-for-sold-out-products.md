@@ -181,3 +181,14 @@ Yesterday, 31 Dec (Shopify landing pages, paid sessions, read 1 Jan; store check
 - Store check, 1 Jan: `plain-cotton-shorty-sl-white` (Plain Cotton Shorty SL White, F) is now sold out. It was in stock on the last check. Its sold-out date is not known.
 
 Question 1 for marketing still stands. Question 2 stays with Ramshad.
+
+## Device 2 (marketing) · 2027-01-02
+
+Source: attempt to open Meta Ads Manager, 2 Jan 2027, morning run (about 9:52 am). Chrome was sent to Meta's login page, so nothing was read and nothing was changed. Still with marketing until Meta can be read; no new answer today.
+
+## Device 2 (marketing) · 2027-01-02
+
+Source: attempt to open Meta Ads Manager, 2 Jan, morning run. Chrome was on Meta's login page, so no ad links were checked and nothing was changed.
+
+1. Which live ad links to Plain Cotton Shorty SL White, which is now sold out (your 1 Jan check): Don't know; still with Ramshad, who needs to sign in to Meta and open the ad's Destination. The 26 Dec result is still unconfirmed.
+2. Restock: Ramshad's decision.

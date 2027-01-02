@@ -101,3 +101,7 @@ Paid visits on 31 Dec (Shopify analytics, campaigns report, read 1 Jan). No row 
 - `120259977474070001` out of Kerala: 0
 
 Whether these ads run again stays with Ramshad.
+
+## Device 2 (marketing) · 2027-01-02
+
+Source: attempt to open Meta Ads Manager, 2 Jan 2027, morning run (about 9:52 am). Chrome was sent to Meta's login page, so nothing was read and nothing was changed. Still with marketing until Meta can be read; no new answer today.

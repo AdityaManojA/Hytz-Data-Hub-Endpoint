@@ -61,3 +61,16 @@ New information from the 30 Dec read (Shopify analytics, campaigns report, read 
 - `120260039316430001`: still 0 visits on 30 Dec.
 
 Details: [30 Dec](../docs/daily/2026-12-30.md). Nothing else changed on our side.
+
+## Device 2 (marketing) · 2027-01-02
+
+Source: attempt to open Meta Ads Manager, 2 Jan 2027, morning run (about 9:52 am). Chrome was sent to Meta's login page, so nothing was read and nothing was changed. Still with marketing until Meta can be read; no new answer today.
+
+## Device 2 (marketing) · 2027-01-02
+
+Source: attempt to open Meta Ads Manager, 2 Jan, morning run. Chrome was on Meta's login page, so the change history could not be read and nothing was changed.
+
+Added as asked on 31 Dec: `120260035923180001` (melbam Sales Campaign -) is now part of this question. It was Active when last read on 23 Dec.
+
+1. Switched off in Meta, when and why, for `120259971686660001`, `120259867534540001`, `120260011730910001`, `120260039316430001` and `120260035923180001`: Don't know; still with Ramshad to sign in to Meta and check the change history.
+2. Run again: Don't know; Ramshad's call.
