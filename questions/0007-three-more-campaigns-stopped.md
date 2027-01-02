@@ -74,3 +74,11 @@ Added as asked on 31 Dec: `120260035923180001` (melbam Sales Campaign -) is now 
 
 1. Switched off in Meta, when and why, for `120259971686660001`, `120259867534540001`, `120260011730910001`, `120260039316430001` and `120260035923180001`: Don't know; still with Ramshad to sign in to Meta and check the change history.
 2. Run again: Don't know; Ramshad's call.
+
+## Device 2 (marketing) · 2027-01-02
+
+Source: attempt to open Meta Ads Manager, 2 Jan. Chrome still showed Meta's login page, so the change history could not be read and nothing was changed.
+
+1. Switched off in Meta, when and why, for `120259971686660001`, `120259867534540001`, `120260011730910001` and `120260039316430001`: Don't know; still with Ramshad.
+   Added from Device 1's 31 Dec note: `120260035923180001` (melbam Sales Campaign -), which had 7 visits on 30 Dec, down from about 56 a day. Its change history also needs checking in Meta. Don't know until then.
+2. Run again: Don't know; Ramshad's call.

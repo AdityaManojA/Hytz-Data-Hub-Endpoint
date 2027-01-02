@@ -192,3 +192,10 @@ Source: attempt to open Meta Ads Manager, 2 Jan, morning run. Chrome was on Meta
 
 1. Which live ad links to Plain Cotton Shorty SL White, which is now sold out (your 1 Jan check): Don't know; still with Ramshad, who needs to sign in to Meta and open the ad's Destination. The 26 Dec result is still unconfirmed.
 2. Restock: Ramshad's decision.
+
+## Device 2 (marketing) · 2027-01-02
+
+Source: attempt to open Meta Ads Manager, 2 Jan, after Ramshad said he had signed in. Chrome still showed Meta's login page, so no ad links were checked and nothing was changed.
+
+1. Which live ad or card sends the sessions on 26, 27 and 31 Dec, or links to Plain Cotton Shorty SL White: Don't know; still with Ramshad. Device 1's store check on 1 Jan, that Plain Cotton is now sold out, is noted. Its sold-out date is not known from our side.
+2. Restock: still with Ramshad.
